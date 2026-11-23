@@ -16,11 +16,24 @@ public class Arrayss {
        else {
            a[index]=nvalue;
    }}
+
+
        public void delete(int []a, int index ) {
            if (index < 0 || index >= a.length)
                System.out.println("index not found");
            else
                a[index] = 0;}
+
+
+    public void shift_left_delete(int []a , int index){
+        if (index < 0 || index >= a.length){
+            System.out.println("index not found");
+        return;}
+        for (int i=index ; i<a.length-1 ; i++){
+            a[i] =a[i+1];
+        }
+        a[a.length-1]=Integer.MIN_VALUE;
+    }
 
     public int LinearSearch(int []a , int svalue){
         for (int i=0 ;i<a.length ; i++){
@@ -28,7 +41,26 @@ public class Arrayss {
                 return i;
         }
         return -1;
-    }}
+    }
+
+    public int BinarySearch(int []a , int svalue , int fIndex , int lIndex){
+       while (fIndex <= lIndex){
+           int mid = (fIndex + lIndex)/2;
+           if (svalue == a[mid])
+               return mid;
+           if (svalue > a[mid])
+               fIndex = mid + 1;
+           if(svalue < a[mid])
+               lIndex = mid - 1; }
+        return -1;
+    }
+
+
+
+
+
+
+}
 
 
 
