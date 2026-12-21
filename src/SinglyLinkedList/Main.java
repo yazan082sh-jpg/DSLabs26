@@ -9,6 +9,7 @@ public class Main {
         slist.addFirst(40);
         slist.addLast(90);
         slist.addLast(70);
+        slist.addLast(100);
         slist.removeFirst();
         System.out.println(slist.getFirst());
         slist.removeLast();
