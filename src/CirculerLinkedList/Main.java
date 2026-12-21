@@ -9,6 +9,7 @@ public class Main {
         clist.addLast("Hussein");
         clist.addLast("Karam");
         clist.addLast("Majd");
+        clist.addLast("Aml");
         clist.removeFirst();
         clist.removeLast();
         System.out.println(clist.getFirst());
